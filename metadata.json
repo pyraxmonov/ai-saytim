@@ -1,0 +1,9 @@
+
+{
+  "name": "Lumina AI O'zbekiston",
+  "description": "Eng mukammal AI platformasi. O'zbek tili va global bozor uchun maxsus ishlab chiqilgan.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
